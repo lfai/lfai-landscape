@@ -2675,6 +2675,16 @@ landscape:
             license: MIT
             logo: diffprivlib.svg
             crunchbase: https://www.crunchbase.com/organization/ibm
+          - item:
+            name: Vestige
+            description: >-
+              Deterministic Rust execution-safety kernel, causal proof engine, and signed coding-agent OS
+              with 102+ local pre-execution rules, a BLAKE3 Merkle Mountain Range ledger, fips204 ML-DSA
+              post-quantum hybrid envelopes, and offline Ed25519 in-toto DSSE proof-carrying PRs.
+            homepage_url: https://samvallad33.github.io/vestige/
+            repo_url: https://github.com/samvallad33/vestige
+            license: AGPL-3.0
+            logo: vestige.svg
   - category:
     name: LF AI & Data Member Company
     subcategories:
